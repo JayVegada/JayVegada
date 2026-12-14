@@ -31,7 +31,7 @@ I build practical software tools from first principles—starting with open-sour
 | System | What It Solves | Core Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **AeroTwin** | Interactive aerospace piston-engine digital twin prototype with telemetry architecture visuals | HTML5, CSS3, JS, Vercel | [Live Demo](https://aero-twin-opal.vercel.app/) |
-| **GTU Study Ecosystem** | Syllabus-aligned, searchable study hubs across core subjects (OOP, OS, COA, DBMS, WAD, PDS) | HTML5, CSS3, JavaScript | [SEM 5](https://jayvegada.github.io/gtu-sem5-studyhub/) [OOP](https://jayvegada.github.io/OOP-Study-Hub/) · [OS](https://jayvegada.github.io/OS-Study-Hub/) · [COA](https://jayvegada.github.io/COA-Study-Hub/) |
+| **GTU Study Ecosystem** | Syllabus-aligned, searchable study hubs across core subjects (OOP, OS, COA, DBMS, WAD, PDS) | HTML5, CSS3, JavaScript | [SEM 5](https://jayvegada.github.io/gtu-sem5-studyhub/) · [OOP](https://jayvegada.github.io/OOP-Study-Hub/) · [OS](https://jayvegada.github.io/OS-Study-Hub/) · [COA](https://jayvegada.github.io/COA-Study-Hub/) |
 | **Multi-College C++ Debugging Challenge** | Designed and ran an inter-college contest: grading engine, anomaly detection, question bank, and ops | C++, Systems & Ops | *Lead Architect* |
 | **GTU SPI/CGPA Calculator** | Live-updating grade calculator built strictly around GTU's credit and grading rules | JavaScript, HTML5, CSS3 | [Live Tool](https://jayvegada.github.io/gtu-spi-calculator/) |
 | **AI Engineer Roadmap** | Structured, first-principles learning path cutting through fragmented AI/ML tutorials | HTML5, CSS3, JavaScript | [Live Guide](https://jayvegada.github.io/ai-engineer-roadmap/) |
