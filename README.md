@@ -30,8 +30,9 @@ I build practical software tools from first principles—starting with open-sour
 
 | System | What It Solves | Core Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **GTU Sem 5 Study Hub** | 6 offline-first subject hubs, audited against all 6 W-26 papers (126 sub-questions: 81 direct, 42 partial, 3 missed) | HTML5, CSS3, JavaScript | [Live](https://jayvegada.github.io/gtu-sem5-studyhub/) · [Audit](https://github.com/JayVegada/gtu-sem5-studyhub#post-exam-accuracy-log-w-26) |
+| **Earlier GTU Study Hubs** | Searchable, syllabus-aligned hubs for OOP, OS, and COA | HTML5, CSS3, JavaScript | [OOP](https://jayvegada.github.io/OOP-Study-Hub/) · [OS](https://jayvegada.github.io/OS-Study-Hub/) · [COA](https://jayvegada.github.io/COA-Study-Hub/) |
 | **AeroTwin** | Interactive aerospace piston-engine digital twin prototype with telemetry architecture visuals | HTML5, CSS3, JS, Vercel | [Live Demo](https://aero-twin-opal.vercel.app/) |
-| **GTU Study Ecosystem** | Syllabus-aligned, searchable study hubs across core subjects (OOP, OS, COA, DBMS, WAD, PDS) | HTML5, CSS3, JavaScript | [SEM 5](https://jayvegada.github.io/gtu-sem5-studyhub/) · [OOP](https://jayvegada.github.io/OOP-Study-Hub/) · [OS](https://jayvegada.github.io/OS-Study-Hub/) · [COA](https://jayvegada.github.io/COA-Study-Hub/) |
 | **Multi-College C++ Debugging Challenge** | Designed and ran an inter-college contest: grading engine, anomaly detection, question bank, and ops | C++, Systems & Ops | *Lead Architect* |
 | **GTU SPI/CGPA Calculator** | Live-updating grade calculator built strictly around GTU's credit and grading rules | JavaScript, HTML5, CSS3 | [Live Tool](https://jayvegada.github.io/gtu-spi-calculator/) |
 | **AI Engineer Roadmap** | Structured, first-principles learning path cutting through fragmented AI/ML tutorials | HTML5, CSS3, JavaScript | [Live Guide](https://jayvegada.github.io/ai-engineer-roadmap/) |
@@ -47,8 +48,8 @@ I build practical software tools from first principles—starting with open-sour
 
 ## Beyond the Terminal
 
-* **Team Execution:** Captain of a competitive kabaddi team — managing coordination and split-second calls under pressure.
-* **Strategy:** Studying decision-making, incentives, and leadership through the *Mahabharata* and game theory, applying those models to engineering execution.
+- **Team Execution:** Captain of a competitive kabaddi team — managing coordination and split-second calls under pressure.
+- **Strategy:** Studying decision-making, incentives, and leadership through the *Mahabharata* and game theory, applying those models to engineering execution.
 
 ---
 
